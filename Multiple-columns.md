@@ -42,4 +42,7 @@ When trying to divide a page into multiple columns, you can use this simple snip
 }
 ```
 
-__Note:__ This does set `box-sizing: border-box` on __all__ elements. To avoid this change `* {` to `[class*='col-']`.
+__Note:__ This does set `box-sizing: border-box` on __all__ elements. To avoid this change `* {` to 
+`[class*='col-']`.
+
+__Todo:__ Try http://www.meetsally.com/.
